@@ -271,6 +271,8 @@
             transition: all .2s ease;
         }
 
+        @media (min-width: 768px) { .strip-text { flex: 0 1 260px; } }
+
         .logo-strip img:hover {
             opacity: 1;
             transform: translateY(-1px);
@@ -630,18 +632,17 @@
             <!-- Logos -->
             <div class="qm-card p-3 p-md-4 mt-5">
                 <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
-                    <div>
+                    <div class="strip-text">
                         <div class="fw-semibold">Operadoras atendidas</div>
                         <div class="small-muted">Trabalhamos com opções para diferentes perfis e necessidades.</div>
                     </div>
-                    <div class="logo-strip d-flex flex-wrap align-items-center gap-4 justify-content-md-end">
+                    <div class="logo-strip d-flex flex-wrap align-items-center gap-3 gap-lg-4 justify-content-md-end">
                         <img loading="lazy" alt="Hapvida"
                             src="assets/logos/hapvida.png" />
                         <img loading="lazy" alt="Bradesco"
                             src="assets/logos/bradesco.svg" />
-                        <!-- Select (ícone do app - pode trocar por logo oficial quando tiver o arquivo) -->
-                        <img loading="lazy" alt="Select"
-                            src="assets/logos/select.png" width="34" height="34" />
+                        <img loading="lazy" alt="Select Operadora de Planos de Saúde"
+                            src="assets/logos/select-logo.png" width="482" height="132" style="max-height:46px" />
                         <img src="assets/logos/oeste.svg" alt="Oeste Saúde" width="163" height="24"
                             loading="lazy" />
                     </div>
@@ -725,9 +726,9 @@
                 <!-- Select -->
                 <div class="col-md-6 col-xl-3">
                     <div class="qm-card p-4 h-100">
-                        <img loading="lazy" class="mb-3" alt="Select"
-                            src="assets/logos/select.png" width="34" height="34"
-                            style="max-height:34px;width:auto;border-radius:10px" />
+                        <img loading="lazy" class="mb-3" alt="Select Operadora de Planos de Saúde"
+                            src="assets/logos/select-logo.png" width="482" height="132"
+                            style="max-height:46px;width:auto" />
                         <div class="small-muted mb-3">Planos com alternativas para diferentes perfis.</div>
                         <ul class="list-unstyled small mb-4">
                             <li class="mb-2"><i class="bi bi-check-circle-fill me-2"
