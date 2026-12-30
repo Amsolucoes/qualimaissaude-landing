@@ -136,6 +136,8 @@
 
         .eyebrow { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--qm-primary-700); margin-bottom: .6rem; }
         .text-gradient { background: linear-gradient(90deg, var(--qm-blue) 0%, #6f42c1 60%, var(--qm-orange) 120%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        /* nome da marca nunca quebra em duas linhas */
+        .nome-marca { white-space: nowrap; }
         .stat { text-align: center; padding: .5rem 1rem; }
         .stat .num { font-size: 1.5rem; font-weight: 800; letter-spacing: -.03em; color: var(--qm-primary-700); line-height: 1.1; }
         .stat .lbl { font-size: .85rem; color: var(--qm-muted); }
@@ -542,7 +544,7 @@
                     </div>
 
                     <h1 class="display-5 fw-bold section-title">
-                        Encontre o plano de saúde ideal com a <span class="text-gradient">QualiMais Saúde</span>
+                        Encontre o plano de saúde ideal com a <span class="text-gradient nome-marca">QualiMais&nbsp;Saúde</span>
                     </h1>
                     <p class="lead small-muted mt-3">
                         Cotação clara, comparativo de cobertura e suporte do início ao fim.
